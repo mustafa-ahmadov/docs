@@ -1,0 +1,101 @@
+---
+title: "Author and Publish Exam Papers in Paragon"
+sidebarTitle: "Exam Papers"
+description: "How to create, configure, and publish exam papers in Paragon — including setting duration, passing percentage, and publish status."
+---
+
+An **exam paper** lives under a subject and contains the set of questions a candidate will be asked. When you assign a test to a candidate you are assigning a specific paper, so a well-configured paper is the foundation of every assessment in Paragon.
+
+## Navigate to Exam Papers
+
+Go to **Exam papers** in the sidebar, then click the **Questions** tab. Use the subject pills at the top to switch between subjects — the papers belonging to the selected subject appear in the row below.
+
+## Create a Paper
+
+<Steps>
+  <Step title="Select a subject">
+    Click the subject pill that should own the new paper. If no subjects appear, ask a super admin to create one or assign you a subject scope.
+  </Step>
+  <Step title="Enter a paper title">
+    In the **New paper title** field, type a clear name for the paper — for example, "Quarter 1 Mock" or "Finance Entrance 2025".
+  </Step>
+  <Step title="Add the paper">
+    Click **Add paper**. The paper is created in **Draft** status and is immediately selected so you can begin configuring it.
+  </Step>
+</Steps>
+
+<Note>
+  New papers inherit the **default duration** set on their parent subject. You can override this in the Paper details form at any time.
+</Note>
+
+## Configure Paper Details
+
+After selecting a paper, the **Paper details** section appears. Fill in each field and click **Save paper details** to apply your changes.
+
+| Field | Description | Constraints |
+|---|---|---|
+| **Title** | The name shown to candidates on their dashboard | 2–200 characters |
+| **Duration (minutes)** | Total time allowed for the exam | 5–300 minutes |
+| **Passing (%)** | Minimum weighted score percentage to pass | 0–100 (default 60) |
+| **Status** | Controls whether candidates can access the paper | Draft, Published, or Archived |
+
+### Paper Status
+
+<CardGroup cols={3}>
+  <Card title="Draft" icon="pencil">
+    Hidden from candidates. Use this while you are authoring and reviewing questions. All new papers start in Draft.
+  </Card>
+  <Card title="Published" icon="circle-check">
+    Visible and accessible to candidates who have been assigned this paper. Only published papers can be started by candidates.
+  </Card>
+  <Card title="Archived" icon="box-archive">
+    No longer accessible to candidates, even if previously assigned. Use this when a paper is retired.
+  </Card>
+</CardGroup>
+
+## Publish a Paper
+
+Change the **Status** dropdown from **Draft** to **Published**, then click **Save paper details**. Paragon will immediately validate the paper before publishing.
+
+<Warning>
+  You cannot publish a paper that still contains short-answer questions. A notice will appear in the paper alongside a **Remove all short-answer questions** button — only super admins can use this button. Click it to clear them, then retry publishing.
+</Warning>
+
+## Exam Paper Lifecycle
+
+<Steps>
+  <Step title="Create paper">
+    Add a new paper under the correct subject. It starts in **Draft** status.
+  </Step>
+  <Step title="Add questions">
+    Switch to the **Questions** section of the paper and build out your question set. See [Add and Edit Questions](/admin/questions) for details.
+  </Step>
+  <Step title="Preview">
+    Toggle **Preview** mode at the top of the paper to see exactly what candidates will see — answer keys are hidden in this view.
+  </Step>
+  <Step title="Publish">
+    Open **Paper details**, set status to **Published**, and click **Save paper details**.
+  </Step>
+  <Step title="Assign to candidates">
+    Go to the candidate management section and assign the published paper to the relevant candidates.
+  </Step>
+  <Step title="Archive when done">
+    Once an exam session has ended and you no longer need candidates to access the paper, set its status to **Archived**.
+  </Step>
+</Steps>
+
+## Duplicate a Paper
+
+To create a copy of an existing paper — for example, to produce a variant or a refreshed version — click **Duplicate** in the paper's action menu. A new paper is created in **Draft** status with the title "(copy)" appended, containing all the same questions and settings. You can then edit the copy independently.
+
+<Note>
+  Papers that contain coding questions cannot be duplicated. Remove any coding questions from the paper before using the Duplicate action.
+</Note>
+
+## Delete a Paper
+
+Click **Delete** in the paper's action menu and type the exact paper title in the confirmation dialog to confirm. Deletion is permanent and removes all questions associated with the paper.
+
+<Warning>
+  Deleting a paper also removes all candidate submissions and results tied to it. This action cannot be undone.
+</Warning>

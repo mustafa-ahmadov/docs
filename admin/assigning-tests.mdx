@@ -1,0 +1,85 @@
+---
+title: "Assign Exam Papers to Candidates in Paragon"
+sidebarTitle: "Assigning Tests"
+description: "How to assign a published exam paper to a candidate in Paragon, including eligibility rules and what candidates see after assignment."
+---
+
+Assigning a test gives a specific candidate access to sit a specific exam paper. Until you assign a paper, the candidate's dashboard is empty and they have nothing to open. The assignment is a one-to-one link — a paper can only be assigned to any given candidate once, so you never accidentally duplicate an exam session.
+
+## Prerequisites
+
+Before you can assign a paper, make sure the following conditions are met:
+
+<CardGroup cols={2}>
+  <Card title="Paper must be published" icon="file-check">
+    Only papers with **Published** status appear in the assignment dropdown. Draft and archived papers are not assignable.
+  </Card>
+  <Card title="No coding questions" icon="code">
+    Papers that contain at least one coding-type question are excluded from assignment. Remove or replace coding questions before publishing if you want to assign the paper.
+  </Card>
+  <Card title="Candidate account must exist" icon="user">
+    Create the candidate account first via **Users → Create user** before attempting to assign.
+  </Card>
+  <Card title="Candidate must be active" icon="toggle-right">
+    An inactive candidate cannot start an exam. Ensure the account is active before or after assignment.
+  </Card>
+</CardGroup>
+
+## Assigning a test
+
+<Steps>
+  <Step title="Go to the Assign test tab">
+    Navigate to **Users** in the sidebar, then click the **Assign test** tab.
+  </Step>
+  <Step title="Select the candidate">
+    Choose the candidate from the **Candidate** dropdown. Each entry shows the candidate's display name and email address to help you pick the right person.
+  </Step>
+  <Step title="Select the paper">
+    Choose the paper from the **Paper** dropdown. Each entry shows the subject name and paper title (for example, *Economics · Q3 Mock Exam*).
+  </Step>
+  <Step title="Confirm the assignment">
+    Click **Assign**. Paragon records the assignment and redirects you to the Candidates tab with that candidate's row expanded so you can confirm the paper now appears in their list.
+  </Step>
+</Steps>
+
+<Tip>
+  You can also assign a paper during candidate creation — use the **Assign a paper (optional)** field on the **Create user** tab. This saves a separate trip to the Assign test tab when onboarding new candidates.
+</Tip>
+
+## What the candidate sees after assignment
+
+As soon as the assignment is saved:
+
+- The paper appears on the candidate's dashboard with the status **Assigned**
+- The candidate can open and start the exam at any time while the paper remains in **Published** status
+- Once they begin, the status changes to **In progress**; after they submit, it changes to **Submitted**
+
+## Subject scope
+
+Subject admins can only assign papers from their assigned subjects. Papers belonging to other subjects do not appear in the **Paper** dropdown. Super admins can assign any published, non-coding paper across all subjects.
+
+## Error cases
+
+| Situation | What you see |
+|-----------|-------------|
+| Paper already assigned to this candidate | A clear error message is shown — no duplicate assignment is created |
+| No candidates in the list | An empty-state message prompts you to create a candidate first |
+| No papers in the dropdown | An empty-state message prompts you to publish a paper without coding questions |
+
+<Warning>
+  If the **Paper** dropdown is empty even though you have published papers, check that none of those papers contain coding-type questions. Papers with any coding question are hidden from the assignment flow.
+</Warning>
+
+## Removing an assignment
+
+Super admins can unassign a paper directly from the expanded candidate row in the Candidates tab. Locate the assignment in the candidate's **Assigned papers** list and click **Unassign**. A confirmation dialog will ask you to type **UNASSIGN** before the action proceeds.
+
+<Note>
+  Removing an assignment permanently deletes any in-progress responses and scores for that session. This action cannot be undone.
+</Note>
+
+## Resetting an assignment so a candidate can retake
+
+If a candidate has already started or submitted an exam and needs to retake it, super admins can reset the existing assignment rather than removing and recreating it. From the expanded candidate row, click **Reset** on the assignment. A confirmation dialog will ask you to type **RESET** before the action proceeds.
+
+Resetting clears the candidate's answers, score, and timestamps, returning the assignment to **Assigned** status. The previous submission data is permanently deleted.

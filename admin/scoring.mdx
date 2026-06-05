@@ -1,0 +1,106 @@
+---
+title: "Configure Exam Scoring and Difficulty Multipliers"
+sidebarTitle: "Scoring"
+description: "How Paragon calculates weighted exam scores using per-question marks and difficulty multipliers, and how to configure them per subject."
+---
+
+Paragon uses a **weighted scoring** model: every question has a base mark value and a difficulty level, and the two are combined to produce a final mark for that question. This means a hard question can carry more weight than an easy one, giving you fine-grained control over how the paper rewards depth of knowledge.
+
+## How the Weighted Score Is Calculated
+
+The final mark for each question is:
+
+```
+final marks = base marks × difficulty multiplier
+```
+
+The **base marks** value is set per question (1–100). The **difficulty multiplier** is set per subject and varies by difficulty level.
+
+### Default Multipliers
+
+When no custom multipliers have been configured for a subject, Paragon applies these defaults:
+
+| Difficulty | Default Multiplier |
+|---|---|
+| Easy | ×1.0 |
+| Medium | ×1.5 |
+| Hard | ×2.0 |
+| Not set | ×1.0 |
+
+**Example:** a question with 2 base marks and difficulty set to **Hard** earns `2 × 2.0 = 4 marks`.
+
+### Worked Example
+
+The table below shows how weighted marks are calculated across a short paper:
+
+| Question | Base Marks | Difficulty | Multiplier | Final Marks |
+|---|---|---|---|---|
+| Q1 | 1 | Easy | ×1.0 | 1.0 |
+| Q2 | 2 | Medium | ×1.5 | 3.0 |
+| Q3 | 1 | Hard | ×2.0 | 2.0 |
+| **Total** | | | | **6.0** |
+
+The **total weighted marks** for this paper is 6.0. A candidate who answers all three questions correctly would score 6.0 marks.
+
+## Pass / Fail Determination
+
+Each paper has a **passing percentage** (set in the Paper details form, default 60%). Paragon determines pass or fail as follows:
+
+```
+score% = (candidate's total weighted marks ÷ paper's total weighted marks) × 100
+```
+
+- If `score%` ≥ passing percentage → **Passed**
+- If `score%` < passing percentage → **Failed**
+
+Using the example above: a paper with 6.0 total weighted marks and a 60% passing threshold requires a candidate to earn at least 3.6 marks to pass.
+
+## Configure Multipliers Per Subject
+
+Custom multipliers are set at the **subject** level and apply to all papers within that subject. Only **super admins** can change them.
+
+<Steps>
+  <Step title="Open the Settings tab">
+    Go to **Exam papers** → **Settings** tab.
+  </Step>
+  <Step title="Select a subject">
+    Click the subject pill you want to configure.
+  </Step>
+  <Step title="Enter multiplier values">
+    Under **Scoring multipliers**, enter new values for **Easy**, **Medium**, and **Hard**. Each value must be between **0.01** and **99** (decimal values such as 1.25 are allowed).
+  </Step>
+  <Step title="Save">
+    Click **Save multipliers**. The new values take effect immediately for all papers under that subject.
+  </Step>
+</Steps>
+
+<Note>
+  Multiplier changes apply at grading time. If a candidate has already submitted a paper, their recorded score reflects the multipliers that were active when their answers were graded — re-grading does not happen automatically.
+</Note>
+
+<Tip>
+  If you want all questions to carry equal weight regardless of their difficulty level, set all three multipliers to **1.0**. This effectively turns off difficulty-based weighting and treats every mark the same.
+</Tip>
+
+## Where Weighted Marks Appear
+
+- **Admin question list** — each question card displays the calculated weighted mark value (e.g. "3.00 marks") next to the difficulty badge.
+- **Candidate exam screen** — candidates can see the weighted mark value for each question while taking the exam.
+- **Results** — candidate scores and the paper's total weighted marks are both stored and displayed in the results view.
+
+## Scoring Reference
+
+<CardGroup cols={2}>
+  <Card title="Base marks" icon="hashtag">
+    Set per question when authoring. Range: 1–100. Represents the raw point value before difficulty is applied.
+  </Card>
+  <Card title="Difficulty multiplier" icon="chart-line">
+    Set per subject in the Settings tab. Applied on top of base marks. Default values: Easy ×1.0, Medium ×1.5, Hard ×2.0.
+  </Card>
+  <Card title="Total weighted marks" icon="sigma">
+    The sum of all final marks across every question in a paper. This is the denominator used to calculate a candidate's score percentage.
+  </Card>
+  <Card title="Passing percentage" icon="circle-check">
+    Set per paper in Paper details. A candidate must reach this percentage of the total weighted marks to receive a **Passed** result.
+  </Card>
+</CardGroup>

@@ -1,0 +1,111 @@
+---
+title: "Add and Edit Exam Questions in Paragon"
+sidebarTitle: "Questions"
+description: "How to add multiple-choice questions to a Paragon exam paper — including single-choice, multi-choice, images, marks, and difficulty."
+---
+
+Questions are the building blocks of every exam paper in Paragon. Each question carries a prompt, a set of answer options, a correct answer key, a mark value, and a difficulty level. Paragon uses the mark value and difficulty together to calculate each question's weighted score, so setting them accurately is important for fair assessment.
+
+## Navigate to the Question List
+
+Go to **Exam papers** → **Questions** tab, select a subject pill, then select a paper. The question list for that paper appears below the paper selector.
+
+## Supported Question Types
+
+Paragon supports two multiple-choice question formats:
+
+| Type | How candidates answer |
+|---|---|
+| **Single-choice** | The candidate picks exactly one answer from the options provided. |
+| **Multiple-choice** | The candidate selects all options they believe are correct — there may be more than one right answer. |
+
+<Note>
+  Short-answer questions are no longer supported. If a paper contains legacy short-answer questions, you must remove them before the paper can be published.
+</Note>
+
+## Add a Question
+
+<Steps>
+  <Step title="Expand the Add question form">
+    Scroll to the bottom of the question list and click **Add a question**. The question form expands in place.
+  </Step>
+  <Step title="Choose the question type">
+    Select **Single choice** or **Multiple choice** using the toggle at the top of the form. This controls how candidates interact with the question and how the answer key is validated.
+  </Step>
+  <Step title="Write the question prompt">
+    Enter the question text in the **Question** field. The prompt can be up to 4,000 characters. Be precise — candidates see exactly this text during the exam.
+  </Step>
+  <Step title="Add an image (optional)">
+    If the question requires a diagram or visual, attach one under **Image (optional)**:
+    - Click **Upload image** to select a file from your computer (PNG, JPEG, WebP, or GIF; max 5 MB).
+    - Or paste a public `https://` URL into the URL field and click **Use URL**.
+
+    The image appears above the answer options on the candidate's exam screen.
+  </Step>
+  <Step title="Define the answer options">
+    The form starts with four blank options labelled A, B, C, D. Fill in the label for each option. You can:
+    - Add up to **12** options by clicking **Add option**.
+    - Remove an option by clicking its trash icon (minimum of 2 options required).
+
+    Option letters are assigned automatically in order (A, B, C, …).
+  </Step>
+  <Step title="Mark the correct answer(s)">
+    Click the lettered circle next to each correct option to mark it. Marked options are highlighted in green.
+    - For **Single choice**, only one option can be marked correct at a time.
+    - For **Multiple choice**, mark all options that are part of the correct answer.
+
+    At least one option must be marked correct before you can save.
+  </Step>
+  <Step title="Set Marks and Difficulty">
+    - **Marks** — the base mark value for this question (1–100, default 1). Difficulty multipliers are applied on top of this value.
+    - **Difficulty** — choose **Easy**, **Medium**, or **Hard**. This feeds into the weighted scoring system. If you leave it unset, a ×1.0 multiplier applies.
+  </Step>
+  <Step title="Save the question">
+    Click **Add question**. The question appears in the numbered list above, showing its type badge, difficulty, weighted marks, and answer key summary.
+  </Step>
+</Steps>
+
+## Edit a Question
+
+Click **Edit** on any question card. The question form opens inline with the current values pre-filled. Make your changes and click **Save question**. Click **Close** (or **Cancel**) to discard changes and collapse the form.
+
+## Duplicate a Question
+
+Click **Duplicate** on a question card to create an exact copy of that question at the end of the paper. The duplicate is created in the same paper and can be edited independently. This is useful for creating question variants or similar questions with slightly different wording.
+
+<Note>
+  The **Duplicate** button is disabled for coding questions. Only single-choice and multiple-choice questions can be duplicated.
+</Note>
+
+## Delete a Question
+
+Click **Delete** on a question card. A confirmation dialog appears showing the question number — confirm to permanently remove the question from the paper.
+
+<Warning>
+  Question deletion is permanent and cannot be undone. If you may need the question again, consider keeping the paper in Draft and editing the question instead of deleting it.
+</Warning>
+
+## Preview Mode
+
+Toggle **Preview** at the top of the paper view to switch into candidate view. In preview mode:
+
+- Answer keys are hidden — options are displayed without any indication of which is correct.
+- Question marks are shown as they would appear to the candidate (weighted values).
+- No edits can be made; switch back to **Edit** mode to make changes.
+
+Use preview mode as a final check before publishing a paper.
+
+<Tip>
+  Set difficulty levels accurately for every question — they feed directly into Paragon's weighted scoring system and affect how each question contributes to the final score. See [Scoring](/admin/scoring) for details.
+</Tip>
+
+## Question Limits and Validation
+
+| Rule | Detail |
+|---|---|
+| Minimum options per question | 2 |
+| Maximum options per question | 12 |
+| Minimum prompt length | 2 characters |
+| Maximum prompt length | 4,000 characters |
+| Marks range | 1–100 |
+| At least one correct answer | Required — the form will not submit without one |

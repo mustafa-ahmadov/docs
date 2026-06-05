@@ -1,0 +1,81 @@
+---
+title: "Create and Manage Admin Accounts in Paragon"
+sidebarTitle: "Admins"
+description: "How super admins create subject admin accounts, assign subject scope, enable or disable access, and reset admin passwords in Paragon."
+---
+
+Admin accounts let you delegate exam authoring, candidate management, and submission review to department leads without giving them full system access. Paragon has two admin roles: **Super admin** accounts have unrestricted access across all subjects, while **Subject admin** accounts are scoped to one or more specific subjects. Only super admins can view and manage other admin accounts.
+
+## Viewing the admins list
+
+Navigate to **Users** in the sidebar and select the **Admins** tab. Each row shows:
+
+- **Display name** and **email address**
+- A **Super admin** or **Subject admin** role badge
+- An **Active / Inactive** status badge
+- Subject badges listing every subject the admin is assigned to (subject admins only)
+- Your own account is labelled **(you)** so you can identify it at a glance
+
+<Note>
+  The **Admins** tab is only visible to super admins. Subject admins do not see this tab.
+</Note>
+
+## Creating a subject admin account
+
+<Steps>
+  <Step title="Open the Create user tab">
+    Go to **Users** and click the **Create user** tab.
+  </Step>
+  <Step title="Set the role to Subject admin">
+    In the **Role** dropdown, select **Subject admin**. A description beneath the field confirms the permissions this role carries.
+  </Step>
+  <Step title="Fill in the account details">
+    Enter the new admin's **Display name**, **Email address**, and a **Password** (minimum 8 characters). Confirm the password in the second field.
+  </Step>
+  <Step title="Assign a subject">
+    Choose the subject this admin will manage from the **Subject to administer** dropdown. The admin will be able to create and edit papers, manage candidates, and review submissions only within this subject.
+  </Step>
+  <Step title="Submit the form">
+    Click **Create user**. Paragon creates the account and redirects you to the Admins tab with the new admin highlighted. They can sign in immediately.
+  </Step>
+</Steps>
+
+<Tip>
+  Use subject admins to delegate exam authoring and candidate management to department leads. They get full control within their subject without touching anything outside it.
+</Tip>
+
+## Understanding subject scope
+
+A subject admin's scope is defined by the subject you assign during account creation. They can:
+
+- Create, edit, and publish exam papers for their subject
+- Create candidate accounts and assign papers from their subject
+- View submission results for papers in their subject
+
+They **cannot** access papers, candidates, or results that belong to other subjects, and they cannot view or manage other admin accounts.
+
+<Warning>
+  Assign subjects carefully. A subject admin gains full management rights over everything inside their assigned subject. If you need to change a subject admin's scope after creation, contact a super admin — there is no self-serve subject reassignment flow for subject admins.
+</Warning>
+
+## Enabling and disabling an admin account
+
+Super admins can toggle the active status of any admin account from the Admins tab.
+
+1. Locate the admin row in the list.
+2. Click **Deactivate** to prevent them from signing in, or **Activate** to restore their access.
+3. The status badge updates immediately.
+
+Disabling an account does not delete any content the admin has created. Papers and candidate assignments they set up remain intact.
+
+<Note>
+  You cannot deactivate your own account. The **Deactivate / Activate** button is hidden on the row labelled **(you)**. This prevents accidental self-lockout.
+</Note>
+
+## Resetting an admin's password
+
+You can set a new password for any admin account — including other super admins — directly from the Admins tab.
+
+1. Locate the admin row and click the **Reset password** button. A dialog opens.
+2. Enter and confirm the new password (minimum 8 characters).
+3. Submit the dialog. The admin can sign in immediately with the new password.

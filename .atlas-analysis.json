@@ -1,0 +1,99 @@
+{
+  "projectType": "saas",
+  "projectName": "Paragon",
+  "projectDescription": "A web-based candidate assessment platform that lets administrators author exam papers and assign them to candidates, who then sit timed multiple-choice tests and receive instant scored results.",
+  "theme": "almond",
+  "primaryColor": "#0071E3",
+  "lightColor": "#E8F1FB",
+  "darkColor": "#003D7A",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Candidate Guide",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "candidate/introduction",
+              "candidate/signing-in",
+              "candidate/dashboard"
+            ]
+          },
+          {
+            "group": "Taking a Test",
+            "pages": [
+              "candidate/starting-a-test",
+              "candidate/answering-questions",
+              "candidate/submitting",
+              "candidate/results"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Admin Guide",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "admin/introduction",
+              "admin/roles",
+              "admin/dashboard"
+            ]
+          },
+          {
+            "group": "Managing Exams",
+            "pages": [
+              "admin/subjects",
+              "admin/exam-papers",
+              "admin/questions",
+              "admin/scoring"
+            ]
+          },
+          {
+            "group": "Managing Users",
+            "pages": [
+              "admin/candidates",
+              "admin/admins",
+              "admin/assigning-tests"
+            ]
+          },
+          {
+            "group": "Results",
+            "pages": [
+              "admin/results-overview",
+              "admin/submission-detail"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Timed multiple-choice exam delivery with live countdown",
+    "Auto-save of candidate answers throughout the exam",
+    "Weighted difficulty scoring (easy / medium / hard multipliers per subject)",
+    "Role-based access: super admin, subject admin, and candidate",
+    "Subject-scoped admin permissions for multi-team organisations",
+    "Instant pass / fail evaluation against a configurable passing percentage",
+    "Paginated results dashboard with pass-rate and average-score metrics",
+    "Per-submission drill-down showing correct, wrong, and unanswered counts",
+    "Exam paper lifecycle: draft → published → archived",
+    "Question image attachments for rich visual questions"
+  ],
+  "publicApiSurface": [
+    "POST /api/auth/sign-in — email + password authentication",
+    "POST /api/auth/sign-out — session invalidation",
+    "POST /api/auth/register — new user registration (admin-initiated)",
+    "POST /api/auth/candidate-access — candidate token generation",
+    "POST /api/questions/upload-image — attach an image to a question",
+    "GET  /api/uploads/[filename] — serve uploaded question images",
+    "/admin — admin dashboard (requires admin role)",
+    "/admin/exams — exam paper and question authoring",
+    "/admin/users — candidate and admin user management",
+    "/admin/results — submission results and analytics",
+    "/candidate — candidate test dashboard",
+    "/candidate/exams/[assignmentId] — live exam-taking interface",
+    "/account — profile page for all roles"
+  ]
+}

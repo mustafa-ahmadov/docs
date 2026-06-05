@@ -1,0 +1,50 @@
+---
+title: "Paragon Admin Roles: Permissions for Each Account Type"
+sidebarTitle: "Roles"
+description: "Understand the super admin, subject admin, and candidate roles in Paragon — what each can access, manage, and see across the platform."
+---
+
+Every Paragon account belongs to exactly one role, and that role controls which parts of the platform you can reach and what actions you can take. Understanding the role model helps you set up your team correctly from day one and avoid granting more access than a person needs.
+
+## The three roles
+
+### Super admin
+
+Super admins have unrestricted access to the entire Paragon platform. You can create and configure subjects, author exam papers for any subject, manage every user account — admin or candidate — view all submitted results, and change system-level settings such as subject scoring configuration. Use this role for platform owners and senior assessment managers who need a complete view of the programme.
+
+### Subject admin
+
+Subject admins work within a defined scope. A super admin assigns them to one or more subjects, and they can do almost everything a super admin can do — but only within those subjects. They can author papers and questions, create candidate accounts, assign papers to candidates, and review results, all limited to their assigned subjects. They cannot manage other admin accounts, access unassigned subjects, or reset passwords for other users.
+
+This role is ideal for team leads or subject-matter experts who own a specific area of the assessment programme but should not have access to the broader platform.
+
+### Candidate
+
+Candidates interact with Paragon through a dedicated candidate interface, not the admin console. They can see and take only the exam papers that an admin has explicitly assigned to them, and they have no visibility into other candidates' work or any administrative data.
+
+## Permissions at a glance
+
+| Capability | Super Admin | Subject Admin | Candidate |
+|---|:---:|:---:|:---:|
+| Manage all subjects | ✓ | — | — |
+| Author exam papers | ✓ | Within scope | — |
+| Create/manage admins | ✓ | — | — |
+| Create candidates | ✓ | ✓ | — |
+| Assign tests | ✓ | Within scope | — |
+| View all results | ✓ | Within scope | — |
+| Reset passwords | ✓ | — | — |
+| View own tests | — | — | ✓ |
+
+## Subject scope explained
+
+When a super admin creates a subject-admin account, they explicitly assign one or more subjects to that account. The subject admin can then see and work with only those subjects — their Exam Papers list, their candidate assignments, and their Results view are all filtered accordingly. They cannot see subjects that are not in their assignment, even if those subjects exist on the platform.
+
+A subject admin's scope can be updated at any time by a super admin: subjects can be added or removed without any disruption to the work already done within the existing scope.
+
+<Tip>
+  Create subject-admin accounts for team leads who manage a specific subject area but should not have visibility into the full assessment programme. This keeps each team focused on their own content and results without risk of accidental changes to other subjects.
+</Tip>
+
+<Warning>
+  Only super admins can reset account passwords and manage other admin accounts. If a subject admin is locked out, a super admin must intervene. Plan your super-admin coverage accordingly — ensure at least two people hold the super-admin role so there is no single point of failure for account recovery.
+</Warning>

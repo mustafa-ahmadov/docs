@@ -1,0 +1,81 @@
+---
+title: "Create and Manage Exam Subjects in Paragon"
+sidebarTitle: "Subjects"
+description: "How to create, rename, and configure exam subjects in Paragon — the top-level containers that group related exam papers together."
+---
+
+A **subject** is the top-level organisational unit in Paragon — for example, "Finance", "Law", or "IT". Every exam paper must belong to exactly one subject, so setting up your subjects first is the natural starting point before you author any papers or questions.
+
+## Navigate to Subjects
+
+Go to **Exam papers** in the sidebar, then click the **Subjects** tab.
+
+<Note>
+  If you are a subject admin (not a super admin), you will only see subjects that a super admin has assigned to you. Contact your super admin if a subject is missing from your view.
+</Note>
+
+## Create a Subject
+
+Only **super admins** can create new subjects.
+
+<Steps>
+  <Step title="Open the Subjects tab">
+    Navigate to **Exam papers** → **Subjects** tab.
+  </Step>
+  <Step title="Fill in the subject name">
+    Type a clear, descriptive name in the **Name** field of the **Add subject** form. Names must be between 2 and 120 characters.
+  </Step>
+  <Step title="Save">
+    Click **Add subject**. The new subject appears in the list immediately and is ready to hold exam papers.
+  </Step>
+</Steps>
+
+<Tip>
+  Use descriptive subject names so candidates can easily identify which area they are being tested in — for example, "Corporate Finance Q1" rather than just "Finance".
+</Tip>
+
+## Rename a Subject
+
+1. Locate the subject in the **Subjects** tab.
+2. Click the **rename** icon (pencil) next to the subject name.
+3. Edit the name in the inline field that appears, then confirm.
+
+<Note>
+  Renaming a subject does not affect any exam papers, questions, or candidate assignments already under that subject.
+</Note>
+
+## Delete a Subject
+
+Deleting a subject is a **destructive, irreversible action** — it permanently removes the subject and all exam papers, questions, and candidate assignments beneath it.
+
+To delete, click **Delete** next to the subject in the Subjects tab and type the exact subject name in the confirmation dialog to proceed. Only super admins can perform this action.
+
+<Warning>
+  Deleting a subject cannot be undone. All exam papers, questions, and candidate results associated with that subject will be permanently removed.
+</Warning>
+
+## Configure Default Duration
+
+Each subject stores a **default duration (minutes)** that is automatically applied whenever a new exam paper is created under it.
+
+To change the default:
+
+1. Go to **Exam papers** → **Settings** tab (super admins only).
+2. Select the subject from the pill selector.
+3. Under **Default duration**, enter the new value in minutes.
+4. Click **Save duration**.
+
+<Note>
+  Changing the default duration here only affects **new** papers created after the change. Existing papers keep their own duration setting and must be updated individually.
+</Note>
+
+## Role Summary
+
+<CardGroup cols={2}>
+  <Card title="Super Admin" icon="shield-check">
+    Can create, rename, delete, and configure all subjects. Can also set scoring multipliers and default duration per subject.
+  </Card>
+  <Card title="Subject Admin" icon="user">
+    Can view and manage exam papers within assigned subjects only. Cannot create or delete subjects.
+  </Card>
+</CardGroup>

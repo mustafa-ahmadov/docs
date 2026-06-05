@@ -1,0 +1,84 @@
+---
+title: "Review Exam Results and Pass Rates in Paragon"
+sidebarTitle: "Results Overview"
+description: "How to use the Paragon Results page — filter submissions by subject or paper, view pass rates, average scores, and navigate to individual results."
+---
+
+The **Results** page is your central dashboard for every scored exam submission within your scope. At a glance you can check overall pass rates, spot trends over the last week, and drill into any individual attempt for a question-by-question breakdown. Everything on this page updates in real time as candidates complete their exams.
+
+## Navigate to Results
+
+Select **Results** from the left-hand sidebar. The page loads all submitted exams you have permission to view. If you are a subject admin, you will only see submissions for the subjects assigned to your account.
+
+## Summary stats
+
+Four stat tiles run across the top of the page and recalculate whenever you apply a filter.
+
+<CardGroup cols={2}>
+  <Card title="Submissions" icon="list-check">
+    Total number of submitted exams that match your current filter selection. Assignments that are still in progress or have not yet been started are excluded.
+  </Card>
+  <Card title="Pass rate" icon="circle-check">
+    Percentage of scored submissions where the candidate's score met or exceeded the paper's passing threshold. Displayed as a whole number alongside a breakdown of how many passed and how many failed.
+  </Card>
+  <Card title="Average score" icon="chart-bar">
+    Mean percentage score across all scored submissions in the current filter. Submissions with no scorable questions are excluded from this calculation and the tile shows **—** if none are available.
+  </Card>
+  <Card title="Last 7 days" icon="calendar-days">
+    Count of submissions received in the seven days leading up to today. Use this to gauge recent exam activity at a glance.
+  </Card>
+</CardGroup>
+
+## Filtering submissions
+
+Use the **Filters** panel beneath the stat tiles to narrow the table to a specific subject or paper. The Subject and Paper filters each have their own **Apply** button and can be applied independently or together.
+
+<Steps>
+  <Step title="Pick a subject">
+    Open the **Subject** dropdown and select the subject you want, then click **Apply** next to it. The Paper dropdown will automatically update to show only papers that belong to that subject.
+  </Step>
+  <Step title="Pick a paper">
+    Open the **Paper** dropdown and select a specific paper, or leave it on **All papers** to see every paper under the chosen subject. Click **Apply** next to it to reload the table.
+  </Step>
+  <Step title="Clear filters">
+    Click **Reset filters** (visible whenever at least one filter is active) to return to the unfiltered view.
+  </Step>
+</Steps>
+
+<Note>
+  Filters are cumulative. Selecting **Subject = Finance** and **Paper = Q1 Mock** shows only Q1 Mock submissions within Finance — not all Finance submissions and all Q1 Mock submissions separately.
+</Note>
+
+## Status tabs
+
+Three tabs sit above the submissions table and let you focus on a particular result category. Each tab label shows a live count based on the current filter.
+
+| Tab | What it shows |
+|-----|---------------|
+| **All** | Every submitted exam matching the current filter (default view) |
+| **Passed** | Submissions where the candidate's score percentage was greater than or equal to the paper's passing percentage |
+| **Failed** | Submissions where the candidate's score percentage fell below the paper's passing percentage |
+
+## Submissions table
+
+The table lists up to 25 rows per page, ordered by most recent submission first. Each row contains:
+
+- **Candidate** — the candidate's display name and email address
+- **Paper** — the paper title and the subject it belongs to
+- **Score** — raw marks earned out of total marks possible, with the percentage shown in parentheses (for example, `18.0 / 25.0 (72%)`)
+- **Result** — a **Passed** or **Failed** badge, or **Unscored** if the submission has no scorable questions
+- **Submitted** — the date and time the candidate submitted the exam
+
+Use the pagination controls at the bottom of the table to move between pages.
+
+### Open a submission
+
+Click anywhere on a row to open the full submission detail view for that candidate, where you can inspect each question, see what the candidate selected, and compare it against the correct answer.
+
+## Pagination
+
+The table shows 25 rows per page. When results span multiple pages, use the **Previous** and **Next** controls at the bottom of the table to navigate. The current page number is shown between the controls.
+
+<Tip>
+  Combine the **Paper** filter with the **Failed** tab to produce a focused list of candidates who need to retake a specific exam. You can then share the paper name and submission dates with your team for follow-up scheduling.
+</Tip>

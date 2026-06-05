@@ -1,0 +1,90 @@
+---
+title: "Create and Manage Candidate Accounts in Paragon"
+sidebarTitle: "Candidates"
+description: "How to add candidate accounts to Paragon, filter candidates by subject, view their assignments, and enable or disable their access."
+---
+
+The **Candidates** tab is your central view for everyone who takes exams in Paragon. From here you can create new candidate accounts, monitor their assigned papers, and control whether they can sign in. Subject admins see only the candidates who have been assigned papers within their subjects; super admins see everyone.
+
+## Viewing the candidates list
+
+Navigate to **Users** in the sidebar, then select the **Candidates** tab. Each row in the list shows:
+
+- **Display name** and **email address**
+- An **Active / Inactive** badge indicating whether the account can sign in
+- A count of how many papers the candidate has been assigned
+- Clicking **Manage** on any row expands it to show every assigned paper alongside its current status — **Assigned**, **In progress**, or **Submitted**
+
+<Note>
+  Subject admins only see candidates whose papers belong to their assigned subjects. If a candidate does not appear in your list, they may have been assigned only to papers outside your scope.
+</Note>
+
+## Filtering by subject
+
+When your organisation has more than one subject, a row of subject filter pills appears above the candidate list. Click any subject pill to narrow the list to candidates who have been assigned at least one paper in that subject. Click **All** to clear the filter.
+
+## Creating a candidate account
+
+<Steps>
+  <Step title="Open the Create user tab">
+    Go to **Users** and click the **Create user** tab. Subject admins see this tab labelled **Create candidate**.
+  </Step>
+  <Step title="Fill in the account details">
+    Enter the candidate's **Display name**, **Email address**, and a **Password** (minimum 8 characters). Confirm the password in the second field.
+  </Step>
+  <Step title="Optionally assign a paper at creation time">
+    Use the **Assign a paper (optional)** dropdown to give the candidate access to a published paper right away. The list shows every published, non-coding paper within your subject scope. Leave it blank if you prefer to assign papers later.
+  </Step>
+  <Step title="Submit the form">
+    Click **Create user**. Paragon creates the account and redirects you to the Candidates tab with the new account highlighted. The candidate can sign in immediately using the credentials you set.
+  </Step>
+</Steps>
+
+<Tip>
+  When onboarding a batch of candidates, assign their paper at creation time to avoid a separate trip to the **Assign test** tab for each one.
+</Tip>
+
+## Enabling and disabling a candidate account
+
+Admins can toggle the active status of a candidate account directly from the Candidates tab. Super admins can do this for any candidate; subject admins can do this for candidates who have been assigned papers within their subjects.
+
+1. Find the candidate in the list.
+2. Click **Deactivate** to prevent them from signing in, or **Activate** to restore access.
+3. The status badge on the row updates immediately.
+
+An inactive candidate retains all their paper assignments and any progress already saved — disabling access does not delete any data.
+
+## Resetting a candidate's password
+
+Super admins can set a new password for any candidate without knowing the current one.
+
+1. Locate the candidate row and click **Manage** to expand it.
+2. Click the **Reset password** button. A dialog opens.
+3. Enter and confirm the new password (minimum 8 characters).
+4. Submit the dialog. The candidate can sign in immediately with the new password.
+
+<Note>
+  Password resets require super admin access. Subject admins do not see the **Reset password** button.
+</Note>
+
+## Assigning an additional paper from the candidate row
+
+Once you expand a candidate row you can assign another paper without leaving the Candidates tab:
+
+1. Click **Manage** on the candidate row to expand it.
+2. Scroll to the **Assign a new paper** section.
+3. Choose a paper from the dropdown — papers already assigned to this candidate are excluded from the list.
+4. Click **Assign**.
+
+The paper appears immediately in the candidate's **Assigned papers** list with status **Assigned**.
+
+## Resetting or removing a paper assignment
+
+Super admins can manage existing assignments directly from the expanded candidate row. Each assigned paper row shows two actions:
+
+- **Reset** — clears the candidate's answers, score, and timestamps so they can retake the exam from scratch. A confirmation dialog requires you to type **RESET** before proceeding.
+- **Unassign** — removes the candidate's access to the paper and permanently deletes any saved answers. A confirmation dialog requires you to type **UNASSIGN** before proceeding.
+
+<Warning>
+  Both Reset and Unassign are destructive and cannot be undone. Reset and Unassign buttons are only available to super admins; subject admins see the buttons as disabled.
+</Warning>

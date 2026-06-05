@@ -1,0 +1,115 @@
+---
+title: "Submission Detail: Per-Question Breakdown in Paragon"
+sidebarTitle: "Submission Detail"
+description: "How to read a candidate's individual submission in Paragon — view their answers, score per question, and overall pass or fail result."
+---
+
+Every submission in Paragon has its own detail page where you can see exactly how a candidate performed — question by question, answer by answer. Open any submission from the Results table and you will land on a full breakdown that shows the candidate's choices alongside the correct answers, the marks earned for each question, and the overall pass or fail verdict.
+
+## Opening a submission
+
+From the **Results** page, click any row in the submissions table. The detail page opens with the candidate's name in the breadcrumb trail and a back link labelled **All results** in the top-right corner to return to the table.
+
+## Summary tiles
+
+Four stat tiles at the top of the page give you the headline numbers for the submission.
+
+<CardGroup cols={2}>
+  <Card title="Score" icon="chart-bar">
+    Raw marks earned out of total marks possible (for example, `18.0 / 25.0`), with the percentage shown below. Displays **—** when the submission has no scorable questions.
+  </Card>
+  <Card title="Correct answers" icon="circle-check">
+    Number of auto-scored questions the candidate answered correctly, expressed as a fraction of the total number of auto-scored questions with answer keys configured (for example, `9 / 12`).
+  </Card>
+  <Card title="Passing" icon="clipboard-list">
+    The minimum score percentage required to pass this paper. Compare it against the Score tile to confirm the pass or fail outcome at a glance.
+  </Card>
+  <Card title="Submitted" icon="clock">
+    The date and time the candidate submitted the exam. Displays **—** if the submission timestamp is unavailable.
+  </Card>
+</CardGroup>
+
+The pass or fail verdict also appears as a badge in the page header, next to the subject and paper names.
+
+## Candidate identity
+
+The **Candidate** section beneath the tiles shows the candidate's full display name, email address, and the time they started the exam. Use this to confirm you are reviewing the correct submission before acting on the results.
+
+## Per-question breakdown
+
+The **Per question breakdown** section lists every question in the paper in the order they appeared to the candidate.
+
+Each question card shows:
+
+- **Question number** — sequential position in the paper
+- **Difficulty badge** — Easy, Medium, or Hard if set on the question
+- **Marks badge** — marks awarded out of marks possible for that question (for example, `2.0 / 3.0`)
+- **Correct / Incorrect / Not answered badge** — the outcome for that question
+- **Question prompt** and any attached image
+- **Answer options** (for multiple-choice questions) — each option is colour-coded:
+  - A green highlight marks the correct answer
+  - A red highlight marks an option the candidate selected incorrectly
+  - Options the candidate selected are labelled **Selected**; the correct option is labelled **Correct**
+- For non-multiple-choice questions, the candidate's raw answer and the correct answer are shown as plain text beneath the prompt
+
+<Note>
+  Only single-choice (MCQ single) and multiple-choice (MCQ multi) questions are auto-scored. Other question types display the candidate's response for reference but do not contribute to the score calculation.
+</Note>
+
+## How scores are calculated
+
+Paragon calculates each question's maximum marks using a difficulty multiplier applied to the question's base marks:
+
+| Difficulty | Default multiplier |
+|------------|-------------------|
+| Easy | 1× |
+| Medium | 1.5× |
+| Hard | 2× |
+
+A candidate earns the full weighted marks for a question only when they select every correct option and no incorrect ones. Partial credit is not awarded — a question is either fully correct or scores zero.
+
+The overall score percentage is then calculated as:
+
+```
+Score % = total marks earned ÷ total marks possible × 100
+```
+
+A submission **passes** when `Score % ≥ paper's passing percentage` and **fails** when `Score % < paper's passing percentage`.
+
+<Note>
+  Difficulty multipliers are configured per subject. If your subject's scoring configuration has been customised, the multipliers above may differ from the defaults shown in the table.
+</Note>
+
+## Difficulty breakdown
+
+Below the per-question list, a **Difficulty breakdown** panel summarises performance by difficulty tier. Each tile shows:
+
+- How many questions at that tier the candidate answered correctly
+- Total marks awarded versus the maximum available
+- A progress bar representing the percentage of available marks earned
+
+Questions that have no difficulty level set are grouped together under **Other**. This view helps you spot whether a candidate struggled with a particular tier rather than the paper as a whole.
+
+<Tip>
+  If you notice that many candidates score zero on the same question, review the question prompt and answer key. A consistently missed question may be ambiguously worded or have an incorrect answer key configured.
+</Tip>
+
+## Frequently asked questions
+
+<AccordionGroup>
+  <Accordion title="Can I edit a score after submission?">
+    No. Scores are calculated automatically from the answer key at the moment of submission and are final. If you believe a score is incorrect, check that the answer key for each question is configured correctly in the paper settings. You cannot manually override a score.
+  </Accordion>
+  <Accordion title="Can a candidate retake an exam?">
+    Yes — a super admin can reset an existing assignment from the candidate's row on the **Candidates** tab. Resetting clears the candidate's answers, score, and timestamps so they can sit the exam again from scratch. The previous submission data is permanently deleted when the reset is confirmed. The previous result will no longer appear in the Results table once the reset is complete.
+  </Accordion>
+  <Accordion title="Why does the score show — instead of a number?">
+    The **—** symbol means the submission has no scorable questions. This happens when all questions in the paper are either not auto-scored question types, or are auto-scored but have no answer key configured. Check the paper's question list and confirm that each MCQ question has a valid answer key. Contact your platform administrator if the paper appears correctly configured but the score still shows **—**.
+  </Accordion>
+  <Accordion title="Why are some questions not highlighted green or red?">
+    Only auto-scored question types (single-choice and multiple-choice) receive correct/incorrect highlighting. Questions of other types — such as short answer or coding — display the candidate's response for your reference but are not evaluated automatically.
+  </Accordion>
+  <Accordion title="What does 'Unscored' mean in the Result column?">
+    The **Unscored** badge appears in the Results table when a submission exists but Paragon could not calculate a score — typically because none of the questions have answer keys. The candidate did submit the exam; the paper simply has no basis for automatic scoring.
+  </Accordion>
+</AccordionGroup>

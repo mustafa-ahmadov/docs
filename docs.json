@@ -1,0 +1,79 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Paragon",
+  "theme": "almond",
+  "colors": {
+    "primary": "#0071E3",
+    "light": "#E8F1FB",
+    "dark": "#003D7A"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Candidate Guide",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "candidate/introduction",
+              "candidate/signing-in",
+              "candidate/dashboard"
+            ]
+          },
+          {
+            "group": "Taking a Test",
+            "pages": [
+              "candidate/starting-a-test",
+              "candidate/answering-questions",
+              "candidate/submitting",
+              "candidate/results"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Admin Guide",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "admin/introduction",
+              "admin/roles",
+              "admin/dashboard"
+            ]
+          },
+          {
+            "group": "Managing Exams",
+            "pages": [
+              "admin/subjects",
+              "admin/exam-papers",
+              "admin/questions",
+              "admin/scoring"
+            ]
+          },
+          {
+            "group": "Managing Users",
+            "pages": [
+              "admin/candidates",
+              "admin/admins",
+              "admin/assigning-tests"
+            ]
+          },
+          {
+            "group": "Results",
+            "pages": [
+              "admin/results-overview",
+              "admin/submission-detail"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/mustafa-ahmadov/paragon"
+    }
+  }
+}

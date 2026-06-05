@@ -1,0 +1,66 @@
+---
+title: "Admin Dashboard: Track Assessment Activity in Paragon"
+sidebarTitle: "Dashboard"
+description: "How to read the Paragon admin dashboard — active candidates, submission counts, pass rate, recent submissions, and subject scope filtering."
+---
+
+After you sign in as an admin, Paragon takes you straight to the dashboard at `/admin`. This page gives you a live snapshot of your assessment programme — active candidate numbers, submission volumes, pass rates, and the latest test activity — without needing to dig into individual records. Subject admins see the same dashboard, but submission figures and the recent submissions panel are filtered to their assigned subjects only.
+
+## Stat tiles
+
+Four tiles run across the top of the dashboard. Each one surfaces a different dimension of your programme's health:
+
+**Active candidates**
+The number of candidate accounts that are currently enabled on the platform. This count is always platform-wide regardless of your role — it reflects the total active candidate pool, not just candidates in your assigned subjects.
+
+**Submissions**
+The total count of exams that candidates have submitted in your scope. For super admins this spans every subject; for subject admins it covers only their assigned subjects.
+
+**Pass rate**
+The percentage of scored submissions where the candidate met or exceeded the paper's passing threshold. The tile colour updates automatically based on the current rate:
+
+| Pass rate | Tile colour |
+|-----------|-------------|
+| 70% and above | Green |
+| 50% – 69% | Yellow |
+| Below 50% | Red |
+
+If no submissions have been scored yet, the tile shows a dash and a note that it is awaiting the first scored submission.
+
+**Last 7 days**
+The number of submissions received in the past seven days. When at least one scored submission exists in your scope, the helper text below the count shows the overall average score percentage across all submissions, giving you a quick sense of how candidates are performing in aggregate.
+
+## Recent submissions
+
+Below the stat tiles, the **Recent submissions** panel lists the five most recently submitted tests in your scope. Each row shows:
+
+- **Candidate name** — the display name of the candidate who submitted.
+- **Subject and paper** — the subject name and exam paper title, so you can see at a glance which area the submission belongs to.
+- **Score percentage** — the candidate's raw score expressed as a percentage of the maximum available marks.
+- **Pass / Fail badge** — a green **Passed** badge or a red **Failed** badge based on whether the score met the paper's passing threshold. If the submission has not yet been scored, a neutral **Pending** badge appears instead.
+- **Submission time** — the date and time the candidate submitted, shown on wider screens.
+
+Click any row to open the full submission detail view, where you can see the candidate's answers, per-question scores, and the complete scoring breakdown.
+
+<Note>
+  If no candidates have submitted any tests yet, the panel displays a placeholder message. The stat tiles above it will also show zero counts or dashes until the first submission arrives.
+</Note>
+
+## Scope filtering for subject admins
+
+If you are a subject admin, submission figures and the recent submissions panel reflect only the subjects assigned to your account. You will not see submissions or results from subjects outside your scope, and there is no option to expand the view manually.
+
+The **Active candidates** tile is an exception: it always shows the total number of enabled candidates across the whole platform, regardless of role. Contact your super admin if you believe your subject assignments are incomplete.
+
+<Tip>
+  The dashboard is designed for quick triage, not deep analysis. For full filtered views — by subject, paper, date range, or pass/fail outcome — go to the **Results** page from the navigation sidebar.
+</Tip>
+
+## Navigation sidebar
+
+The sidebar on every admin page links to the four main sections of the console:
+
+- **Dashboard** — this page; your programme overview.
+- **Exam papers** — author and publish subjects, papers, and questions.
+- **Users** — manage candidate and admin accounts and paper assignments.
+- **Results** — browse and filter all submitted exams in your scope.
